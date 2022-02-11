@@ -1,7 +1,7 @@
 Welcome to the sc202210u1e1-klopiyaz wiki!
 
 
-	@24576    int i = 
+	@24576    
 	D=M       
 	@70
 	D=D-A
