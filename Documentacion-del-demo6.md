@@ -1,4 +1,4 @@
-Welcome to the sc202210u1e1-klopiyaz wiki!
+# Welcome to the sc202210u1e1-klopiyaz wiki!
 
 int R0 = 8192;         @0, D=M, @8192, D=A, @0, M=D      
 int R1 = 8192;         @1, D=M, @8192, D=A, @1, M=D      
